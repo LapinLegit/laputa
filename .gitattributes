@@ -1,0 +1,8 @@
+* text=auto
+.gitattributes text export-ignore
+.gitignore text export-ignore
+*.zig text
+*.zon text
+*.c text diff=cpp
+*.h text diff=cpp
+*.md text diff=markdown
